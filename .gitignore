@@ -1,0 +1,7 @@
+__pycache__/
+avenv/
+generated_music/
+.vscode/
+.idea/
+*.pyc
+*.log
